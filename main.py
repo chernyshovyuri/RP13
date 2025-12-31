@@ -18,3 +18,14 @@ b = 6
 rectangle = rectangle_area(a, b)
 
 print(rectangle)
+
+def circle_area(r):
+
+    c = 3.14 * (r **2)
+    return c
+
+r = 5
+
+circle = circle_area(r)
+print(circle)
+
